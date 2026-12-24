@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>南瓜影视在线观看_影视资源在线观看平台_南瓜影视在线观看指南</title>
+<meta name="description" content="南瓜影视在线观看专题，介绍影视资源在线观看方式、片单推荐、播放指南与常见问题，帮助用户快速找到想看的影片与剧集。">
+<meta name="keywords" content="南瓜影视在线观看,影视资源在线观看,南瓜影视在线观看指南">
+<meta name="theme-color" content="#2f3b8f">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "南瓜影视在线观看",
+  "url": "https://example.com/nangua-yingshi-zaixian-guankan/",
+  "description": "南瓜影视在线观看专题，提供影视资源在线观看方式、片单推荐、播放指南与常见问题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "南瓜影视在线观看",
+    "logo": "https://example.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f3b8f;
+  --brand-2:#6c4bd8;
+  --accent:#f5a524;
+  --ink:#1d2233;
+  --muted:#5a6178;
+  --line:#dfe3ef;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --ok:#138a63;
+  --shadow:0 10px 30px rgba(47,59,143,.12);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#eef1fb 0%,#f7f8fd 28%,#f4f6fc 100%);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:1.05rem;box-shadow:0 6px 16px rgba(47,59,143,.3)
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  padding:.45rem .7rem;border-radius:10px;cursor:pointer;font-weight:700
+}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:var(--muted);
+  font-weight:600;font-size:.95rem;transition:.2s
+}
+.nav a:hover,.nav a:focus-visible{background:#eef1ff;color:var(--brand);outline:none}
+.hero{
+  position:relative;overflow:hidden;padding:4.2rem 0 3.4rem;
+  background:
+    radial-gradient(900px 420px at 78% -10%,rgba(108,75,216,.22),transparent 60%),
+    radial-gradient(700px 380px at 6% 110%,rgba(245,165,36,.18),transparent 60%),
+    linear-gradient(140deg,#25306e 0%,#35429c 45%,#4c39a8 100%);
+  color:#fff;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.32rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  font-size:.85rem;font-weight:600;letter-spacing:.4px
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.22;margin:1rem 0 .9rem;letter-spacing:.5px}
+.hero p{color:#e2e6ff;max-width:56ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn-primary{background:var(--accent);color:#2a1c00;box-shadow:0 10px 24px rgba(245,165,36,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(245,165,36,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.4rem;backdrop-filter:blur(6px)
+}
+.hero-panel h2{font-size:1.05rem;margin:0 0 .9rem;color:#fff;font-weight:700}
+.hero-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.hero-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.93rem;color:#e8ebff}
+.dot{
+  flex:0 0 auto;width:9px;height:9px;margin-top:.55rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(245,165,36,.22)
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:14px;padding:.9rem 1rem;text-align:center
+}
+.stat strong{display:block;font-size:1.45rem;color:#fff;letter-spacing:.5px}
+.stat span{font-size:.84rem;color:#cdd4ff}
+section{padding:3.4rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem
+}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{margin:0;color:var(--muted)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 16px rgba(47,59,143,.06);
+  transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8cfec
+}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9ecf7}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,34,51,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px)
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem}
+.card-body h3{margin:0 0 .45rem;font-size:1.06rem;line-height:1.45}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem}
+.card-meta{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.85rem;font-size:.8rem;color:#7b8199}
+.pill{background:#eef1ff;color:var(--brand);padding:.16rem .55rem;border-radius:999px;font-weight:600}
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:12px;padding:.55rem .9rem
+}
+.search:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(108,75,216,.12)}
+.search input{flex:1;border:none;outline:none;background:transparent;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);font-weight:700;
+  font-size:.85rem;padding:.42rem .9rem;border-radius:999px;cursor:pointer;transition:.2s
+}
+.chip:hover{border-color:#b9c1e8;color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{
+  display:none;text-align:center;padding:2rem;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted)
+}
+.empty.show{display:block}
+.empty button{margin-top:.8rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;box-shadow:0 4px 16px rgba(47,59,143,.06)
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:1.2rem;width:34px;height:34px;border-radius:10px;
+  display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 6px 14px rgba(47,59,143,.28)
+}
+.step h3{margin:.7rem 0 .5rem;font-size:1.05rem}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.quote{
+  background:#fff;border-left:4px solid var(--brand-2);border-radius:0 14px 14px 0;
+  padding:1.2rem 1.3rem;box-shadow:0 4px 16px rgba(47,59,143,.07)
+}
+.quote p{margin:0 0 .7rem;font-size:1rem;color:#2a2f45}
+.quote footer{font-size:.85rem;color:#7b8199}
+.review-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.review-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:flex;gap:.9rem;align-items:flex-start
+}
+.avatar{
+  flex:0 0 auto;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
+  font-weight:800;color:#fff;background:linear-gradient(135deg,#4c39a8,#6c4bd8)
+}
+.review-list strong{display:block;font-size:.95rem}
+.review-list span{font-size:.84rem;color:#7b8199}
+.review-list p{margin:.35rem 0 0;font-size:.9rem;color:var(--muted)}
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.15rem;background:none;border:none;cursor:pointer;text-align:left;
+  font-weight:700;color:var(--ink);font-size:1rem
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{flex:0 0 auto;color:var(--brand-2);font-size:1.3rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{margin:0 0 1.1rem;color:var(--muted);font-size:.93rem}
+.mini-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.5rem .95rem;
+  cursor:pointer;font-weight:700;font-size:.86rem;color:var(--muted);transition:.2s
+}
+.mini:hover{border-color:#b9c1e8;color:var(--brand)}
+.mini.liked{background:#fff1f1;border-color:#f3b9b9;color:#c0392b}
+.mini.saved{background:#eefaf4;border-color:#a8e0c6;color:var(--ok)}
+.site-footer{background:#1c2242;color:#c6cdec;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{margin:0;font-size:.9rem;color:#a9b2d8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.2rem;font-size:.82rem;color:#8f99c4;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:12px;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(47,59,143,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:120
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:#1d2233;color:#fff;
+  padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:.28s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 0;box-shadow:0 12px 24px rgba(47,59,143,.1)
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0;padding:0 1rem}
+  .nav a{padding:.75rem .6rem;border-radius:8px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.6rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="南瓜影视在线观看 首页">
+      <span class="logo-mark" aria-hidden="true">南</span>
+      <span>南瓜影视在线观看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台简介</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#voices">观众点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">影视资源在线观看 · 精选片单 · 播放指南</span>
+          <h1>南瓜影视在线观看，把想看的影片一次找齐</h1>
+          <p>围绕南瓜影视在线观看这一主题，本页整理了影视资源在线观看的实用方法、近期热门片单与播放体验要点，帮助观众在碎片时间里更快找到合适的电影与剧集，减少在多个页面之间反复跳转的麻烦。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#picks">查看精选片单</a>
+            <a class="btn btn-ghost" href="#guide">阅读观看指南</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="南瓜影视在线观看要点">
+          <h2>南瓜影视在线观看关注什么</h2>
+          <ul class="hero-list">
+            <li><span class="dot" aria-hidden="true"></span><span>片源分类清晰，按喜剧、都市、悬疑与纪录片快速筛选。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span>播放前查看清晰度与字幕信息，避免中途反复切换。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span>手机端优先适配，横屏竖屏都能稳定观看。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span>收藏常看片单，下次打开即可继续观看。</span></li>
+          </ul>
+        </aside>
+      </div>
+      <div class="stats" aria-label="平台数据概览">
+        <div class="stat"><strong>1,200+</strong><span>收录影视条目</span></div>
+        <div class="stat"><strong>36</strong><span>细分内容分类</span></div>
+        <div class="stat"><strong>4 步</strong><span>完成在线观看</span></div>
+        <div class="stat"><strong>24h</strong><span>持续更新片单</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Platform Intro</span>
+        <h2>南瓜影视在线观看：一个更顺手的影视入口</h2>
+        <p>很多观众搜索南瓜影视在线观看，真正的需求并不复杂：打开页面就能知道今天有什么可看、点开之后能顺利播放、看过的内容还能找回来。南瓜影视在线观看围绕这三个动作组织内容，把片源检索、播放说明和收藏管理放在同一套体验里。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="南瓜影视在线观看影院银幕与座椅场景" loading="lazy">
+            <span class="tag">片源检索</span>
+          </div>
+          <div class="card-body">
+            <h3>按类型与年份快速定位</h3>
+            <p>通过类型标签、上映年份与语言筛选，把影视资源在线观看的检索过程压缩到几次点击，减少无效浏览。</p>
+            <div class="card-meta"><span class="pill">分类筛选</span><span>秒级响应</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="南瓜影视在线观看手机端播放界面示意" loading="lazy">
+            <span class="tag">播放体验</span>
+          </div>
+          <div class="card-body">
+            <h3>移动端优先的播放布局</h3>
+            <p>页面采用流式布局与弹性图片，手机、平板与桌面端都能保持稳定的画面比例与可读的操作区域。</p>
+            <div class="card-meta"><span class="pill">响应式</span><span>横竖屏适配</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1574906464317-4b34f9e2b8c9?auto=format&fit=crop&w=800&q=70" alt="南瓜影视在线观看收藏片单与设备同步场景" loading="lazy">
+            <span class="tag">收藏管理</span>
+          </div>
+          <div class="card-body">
+            <h3>收藏与观看记录联动</h3>
+            <p>喜欢的影片可以加入收藏，观看进度与片单保持关联，下次进入南瓜影视在线观看时不必重新查找。</p>
+            <div class="card-meta"><span class="pill">收藏</span><span>记录同步</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Curated List</span>
+        <h2>南瓜影视在线观看本周精选片单</h2>
+        <p>下面的片单按内容气质分组，覆盖都市轻喜剧、悬疑推理、家庭情感与自然纪录。输入片名或点击标签即可前端筛选，帮助你更快完成影视资源在线观看的选择。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <span aria-hidden="true">🔍</span>
+          <label for="pickSearch" class="skip">搜索片单</label>
+          <input id="pickSearch" type="search" placeholder="搜索片名、类型或关键词…" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="类型筛选">
+          <button class="chip active" data-filter="全部">全部</button>
+          <button class="chip" data-filter="都市">都市</button>
+          <button class="chip" data-filter="悬疑">悬疑</button>
+          <button class="chip" data-filter="喜剧">喜剧</button>
+          <button class="chip" data-filter="纪录">纪录</button>
+        </div>
+      </div>
+
+      <div class="grid-4" id="pickGrid">
+        <article class="card" data-cat="都市" data-title="晚风里的旧电台 都市 情感">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="南瓜影视在线观看都市情感剧晚风里的旧电台宣传图" loading="lazy">
+            <span class="tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>晚风里的旧电台</h3>
+            <p>深夜电台节目串起三段错过与重逢，节奏舒缓，适合下班后独自观看。</p>
+            <div class="card-meta"><span class="pill">2026</span><span>12 集</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="悬疑" data-title="第七码头的雾 悬疑 推理">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="南瓜影视在线观看悬疑剧第七码头的雾剧照" loading="lazy">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七码头的雾</h3>
+            <p>以港口失踪案为线索，多线叙事层层推进，适合喜欢推理的观众逐集对照线索。</p>
+            <div class="card-meta"><span class="pill">2025</span><span>16 集</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="喜剧" data-title="合租记 喜剧 生活">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="南瓜影视在线观看都市喜剧合租记海报" loading="lazy">
+            <span class="tag">喜剧</span>
+          </div>
+          <div class="card-body">
+            <h3>合租记</h3>
+            <p>四位室友的日常摩擦与和解，笑点密集，单集时长友好，适合通勤时间观看。</p>
+            <div class="card-meta"><span class="pill">2026</span><span>24 集</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="纪录" data-title="山海之间 纪录 自然">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="南瓜影视在线观看自然纪录片山海之间画面" loading="lazy">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>跟随摄影师记录海岸线的四季变化，画面开阔，适合大屏观看。</p>
+            <div class="card-meta"><span class="pill">2025</span><span>6 集</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="都市" data-title="凌晨便利店的灯 都市 治愈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="南瓜影视在线观看治愈系都市剧凌晨便利店的灯剧照" loading="lazy">
+            <span class="tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>凌晨便利店的灯</h3>
+            <p>以夜班店员的视角呈现城市夜晚，故事短小却余味悠长。</p>
+            <div class="card-meta"><span class="pill">2026</span><span>10 集</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="悬疑" data-title="无声证词 悬疑 刑侦">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="南瓜影视在线观看刑侦悬疑剧无声证词剧照" loading="lazy">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>无声证词</h3>
+            <p>围绕物证与口供的矛盾展开，反转节奏克制，推理过程清晰。</p>
+            <div class="card-meta"><span class="pill">2025</span><span>20 集</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="喜剧" data-title="搬家公司奇遇 喜剧 家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="南瓜影视在线观看家庭喜剧搬家公司奇遇剧照" loading="lazy">
+            <span class="tag">喜剧</span>
+          </div>
+          <div class="card-body">
+            <h3>搬家公司奇遇</h3>
+            <p>一次跨城搬家牵出邻里旧事，轻松基调里带着温和的亲情线索。</p>
+            <div class="card-meta"><span class="pill">2026</span><span>18 集</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="纪录" data-title="老手艺 纪录 人文">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="南瓜影视在线观看人文纪录片老手艺画面" loading="lazy">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>老手艺</h3>
+            <p>走访四座城市的传统作坊，记录手工技艺在当代生活中的延续。</p>
+            <div class="card-meta"><span class="pill">2025</span><span>8 集</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="pickEmpty">
+        <p>没有找到匹配的影片，换个关键词或选择其他标签试试。</p>
+        <button class="mini" id="resetFilter" type="button">重置筛选</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2>四步完成南瓜影视在线观看</h2>
+        <p>为了让影视资源在线观看过程更顺畅，可以把操作拆成四个固定动作。建议在开始观看前先确认网络与设备状态，再进入片单页面挑选内容。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认网络与设备</h3>
+          <p>优先使用稳定的 Wi-Fi 或有线网络，观看前关闭占用带宽的后台下载，手机端可开启免打扰模式。</p>
+        </article>
+        <article class="step">
+          <h3>检索并筛选片源</h3>
+          <p>在搜索框输入片名或使用类型标签筛选，结合年份与集数判断是否符合自己的观看偏好。</p>
+        </article>
+        <article class="step">
+          <h3>选择清晰度与字幕</h3>
+          <p>进入播放页后先确认清晰度与字幕语言，如出现卡顿可降低一档清晰度，保持画面连续。</p>
+        </article>
+        <article class="step">
+          <h3>收藏并继续观看</h3>
+          <p>将常看的影片加入收藏，下次打开南瓜影视在线观看即可从收藏列表快速回到上次的位置。</p>
+        </article>
+      </div>
+      <div class="mini-actions" aria-label="页面互动">
+        <button class="mini" id="likeBtn" type="button">👍 点赞 <span id="likeCount">128</span></button>
+        <button class="mini" id="saveBtn" type="button">☆ 收藏本站</button>
+        <button class="mini" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="mini" id="shareBtn" type="button">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Audience Voices</span>
+        <h2>观众怎么看南瓜影视在线观看</h2>
+        <p>我们整理了近期观众对影视资源在线观看体验的反馈，涉及检索效率、播放稳定性与片单质量三个方面。</p>
+      </div>
+      <div class="split">
+        <div>
+          <div class="quote">
+            <p>“以前找片要在好几个页面之间来回切，现在在南瓜影视在线观看里按类型筛一下，几分钟就能定下今晚看什么，省了不少时间。”</p>
+            <footer>—— 观众 · 林先生，每周观看 4 次以上</footer>
+          </div>
+          <ul class="review-list" style="margin-top:1.2rem">
+            <li>
+              <span class="avatar" aria-hidden="true">陈</span>
+              <div>
+                <strong>陈女士</strong><span> · 都市剧爱好者</span>
+                <p>片单说明写得比较具体，能提前知道大概风格，不用点进去才发现不合口味。</p>
+              </div>
+            </li>
+            <li>
+              <span class="avatar" aria-hidden="true">周</span>
+              <div>
+                <strong>周同学</strong><span> · 悬疑推理爱好者</span>
+                <p>悬疑分类下的条目整理得比较清楚，集数和年份标得明白，追剧节奏好安排。</p>
+              </div>
+            </li>
+            <li>
+              <span class="avatar" aria-hidden="true">吴</span>
+              <div>
+                <strong>吴先生</strong><span> · 纪录片观众</span>
+                <p>自然与人文纪录片的画面建议大屏观看，手机上虽然也流畅，但电视端体验更好。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <div class="quote" style="border-left-color:var(--accent)">
+            <p>“手机端布局比较整洁，晚上竖屏看短集数内容很方便，收藏后第二天还能接着看，不用再翻记录。”</p>
+            <footer>—— 观众 · 郑同学，通勤时段观看</footer>
+          </div>
+          <div class="quote" style="margin-top:1.2rem;border-left-color:var(--ok)">
+            <p>“希望片单更新再快一点，不过目前的分类和检索已经够用，南瓜影视在线观看的常用功能基本都能找到。”</p>
+            <footer>—— 观众 · 何女士，家庭观影</footer>
+          </div>
+          <div class="quote" style="margin-top:1.2rem;border-left-color:#4c39a8">
+            <p>“清晰度切换比较顺手，网络不稳定时降一档就能继续看，不会因为加载把剧情断掉。”</p>
+            <footer>—— 观众 · 许先生，夜间观看</footer>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>南瓜影视在线观看常见问题</h2>
+        <p>以下问题来自观众在影视资源在线观看过程中的高频疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>南瓜影视在线观看需要安装额外软件吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不需要。页面采用标准 HTML5 构建，主流浏览器直接打开即可完成浏览与筛选，手机端也无需额外插件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>影片加载缓慢时应该怎么处理？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>先检查网络是否稳定，再适当降低播放清晰度。若使用移动网络，建议切换到 Wi-Fi 环境观看，画面会更连贯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>收藏的片单会丢失吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>收藏状态保存在浏览器本地，清除浏览器数据或更换设备后可能需要重新收藏，建议同时记录感兴趣的片名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>片单多久更新一次？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>精选片单按周更新，遇到节假日或热门剧集上线会适当加快频率，分类标签也会随之调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何订阅下一期片单？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>保存本页链接，按 Ctrl+D 或使用浏览器菜单添加到收藏夹即可。后续访问时直接打开收藏夹即可进入南瓜影视在线观看页面。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>南瓜影视在线观看</h3>
+        <p>专注影视资源在线观看的整理与说明，提供片单推荐、播放指南与常见问题解答，帮助观众更高效地找到想看的电影与剧集。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">平台简介</a></li>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#picks">都市情感剧集</a></li>
+          <li><a href="#picks">悬疑推理内容</a></li>
+          <li><a href="#picks">轻喜剧与生活剧</a></li>
+          <li><a href="#picks">自然人文纪录片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 南瓜影视在线观看 · 内容整理与观看指南</span>
+      <span>影视资源在线观看 · 南瓜影视在线观看指南</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var search = document.getElementById('pickSearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#pickGrid .card');
+  var empty = document.getElementById('pickEmpty');
+  var currentFilter = '全部';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var matchCat = currentFilter === '全部' || cat === currentFilter;
+      var matchKw = kw === '' || title.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show', visible === 0);
+  }
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('resetFilter').addEventListener('click', function(){
+    search.value = '';
+    currentFilter = '全部';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    chips[0].classList.add('active');
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    var n = parseInt(likeCount.textContent,10);
+    likeCount.textContent = liked ? n + 1 : n;
+    showToast(liked ? '感谢点赞，已记录你的喜好' : '已取消点赞');
+  });
+
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.textContent = saved ? '★ 已收藏本站' : '☆ 收藏本站';
+    showToast(saved ? '已收藏，下次可从收藏夹进入' : '已取消收藏');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).then(function(){
+        showToast('分享完成');
+      }, function(){
+        showToast('已取消分享');
+      });
+    } else {
+      showToast('可复制链接后发送给好友进行分享');
+    }
+  });
+
+  var faqButtons = document.querySelectorAll('.faq-q');
+  faqButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      panel.style.maxHeight = isOpen ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+})();
+</script>
+</body>
+</html>
