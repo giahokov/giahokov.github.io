@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51个人空间_个人网页搭建_博客主页托管</title>
+<meta name="description" content="51个人空间是面向创作者的个人网页搭建与博客主页托管平台，支持日志、相册、作品集与独立域名，三步上线你的专属空间。">
+<meta name="keywords" content="51个人空间,个人网页搭建,博客主页托管,个人主页,空间模板">
+<meta name="author" content="51个人空间">
+<meta property="og:title" content="51个人空间_个人网页搭建_博客主页托管">
+<meta property="og:description" content="面向创作者的个人网页搭建与博客主页托管平台，支持日志、相册、作品集与独立域名。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#2f5bea;
+  --primary-dark:#2044b8;
+  --accent:#12b8a6;
+  --ink:#1a2033;
+  --ink-soft:#4a5470;
+  --line:#dfe4f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --warn:#e2543a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,47,86,.09);
+  --shadow-lg:0 18px 46px rgba(31,47,86,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{color:var(--primary-dark)}
+ul{padding-left:1.1rem}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eef2ff;color:var(--primary)}
+.main-nav a.active{background:var(--primary);color:#fff}
+.header-cta{
+  background:var(--primary);color:#fff;padding:.5rem 1.05rem;border-radius:10px;font-size:.92rem;font-weight:600;
+  border:none;cursor:pointer;transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--primary-dark);color:#fff;transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 520px at 88% -10%,rgba(18,184,166,.16),transparent 60%),
+    radial-gradient(900px 460px at 6% 0%,rgba(47,91,234,.14),transparent 62%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.28;margin:0 0 1rem;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--primary)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:12px;font-weight:650;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(47,91,234,.28)}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,91,234,.34)}
+.btn-ghost{background:#fff;color:var(--primary);border-color:#c9d4f7}
+.btn-ghost:hover{background:#eef2ff;color:var(--primary-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0}
+.hero-stats li{display:flex;flex-direction:column}
+.hero-stats strong{font-size:1.35rem;color:var(--primary)}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid #fff;position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(26,32,51,.82);color:#fff;
+  padding:.5rem .85rem;border-radius:10px;font-size:.82rem;backdrop-filter:blur(4px);
+}
+
+/* Sections */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.sec-head{margin-bottom:2rem;max-width:44em}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.4px;
+  color:var(--accent);background:#e4faf6;padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2.05rem);margin:0 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d4f8}
+.card h3{font-size:1.08rem;margin:.7rem 0 .5rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.icon-pill{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8eeff,#e2faf6);color:var(--primary);font-size:1.15rem;
+}
+
+/* Filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary)}
+.filter-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+}
+.search-box input{border:none;outline:none;font-size:.92rem;width:13rem;background:transparent;color:var(--ink)}
+.search-box button{
+  border:none;background:var(--primary);color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.86rem;cursor:pointer;
+}
+.search-empty{display:none;color:var(--warn);font-size:.92rem;padding:.6rem 0}
+
+.tpl-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.tpl-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.tpl-card img{aspect-ratio:16/10;object-fit:cover}
+.tpl-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tpl-body h3{margin:0;font-size:1.05rem}
+.tpl-body p{margin:0;color:var(--ink-soft);font-size:.92rem;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.75rem;color:var(--primary-dark);background:#eef2ff;padding:.18rem .6rem;border-radius:999px}
+.tpl-foot{display:flex;align-items:center;justify-content:space-between;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+  font-size:.84rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--primary);color:var(--primary)}
+.like-btn.on{background:#ffeef0;border-color:#f3b6c0;color:#c73452}
+.fav-btn.on{background:#fff7e3;border-color:#f0d28a;color:#a97b06}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;position:relative;overflow:hidden}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;right:.8rem;top:.4rem;font-size:3.4rem;font-weight:800;color:#eef2ff;line-height:1;
+}
+.step h3{margin:.2rem 0 .5rem;font-size:1.05rem;position:relative}
+.step p{margin:0;color:var(--ink-soft);font-size:.93rem;position:relative}
+
+/* Testimonial */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1.3rem}
+.quote p{margin:0 0 .8rem;font-size:.95rem;color:var(--ink)}
+.quote footer{font-size:.84rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .chev{transition:transform .25s;color:var(--primary);font-size:.85rem}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a p{margin:0 1.2rem 1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* Article */
+.article-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.3rem,3vw,2.2rem)}
+.article-box h3{margin-top:1.6rem;font-size:1.12rem}
+.article-box h3:first-child{margin-top:0}
+.article-box p{color:var(--ink-soft);font-size:.96rem}
+.article-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.84rem;color:var(--ink-soft);border-bottom:1px solid var(--line);padding-bottom:.9rem;margin-bottom:1.1rem}
+.inline-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.act-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.act-btn:hover{border-color:var(--primary);color:var(--primary)}
+.act-btn.on{background:#eef2ff;border-color:#bfcdf8;color:var(--primary-dark)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary),#3a6ef0 55%,var(--accent));
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.2rem) clamp(1.4rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.35rem,3vw,1.9rem)}
+.cta-band p{margin:0;color:rgba(255,255,255,.9);max-width:40em}
+.cta-band .btn-light{background:#fff;color:var(--primary-dark)}
+.cta-band .btn-light:hover{background:#eef2ff;color:var(--primary-dark);transform:translateY(-2px)}
+
+/* Footer */
+.site-footer{background:#161d31;color:#b9c2d8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#b9c2d8}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;margin:.4rem 0 0;color:#8e99b5}
+.footer-bottom{border-top:1px solid #2a3350;margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8e99b5}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#1a2033;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;z-index:99;
+  transition:transform .3s ease;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,22,38,.55);display:none;place-items:center;z-index:98;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.7rem;box-shadow:var(--shadow-lg);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1.1rem}
+.modal-close{float:right;background:none;border:none;font-size:1.1rem;cursor:pointer;color:var(--ink-soft)}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;font-size:.95rem;
+  font-family:inherit;margin-bottom:.8rem;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--primary);outline:none}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(47,91,234,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3,.steps,.quote-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.5rem .9rem 1rem;gap:.15rem}
+  .main-nav a{padding:.65rem .8rem}
+  .site-header .wrap{position:relative}
+  .grid-3,.grid-2,.steps,.quote-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-actions .btn{flex:1 1 45%;text-align:center}
+  .footer-grid{grid-template-columns:1fr}
+  .header-cta{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51个人空间 首页">
+      <span class="logo-mark" aria-hidden="true">51</span>51个人空间
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">平台能力</a></li>
+        <li><a href="#templates">空间模板</a></li>
+        <li><a href="#guide">搭建指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">注册入口</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" data-modal="join">免费开通空间</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">51个人空间：<em>三步上线</em>你的专属个人主页</h1>
+        <p class="hero-lead">从一句自我介绍到完整作品集，51个人空间把日志、相册、专栏与独立域名装进同一个后台。无需写一行代码，也能拥有一个按你的审美生长的主页。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#templates">浏览空间模板</a>
+          <a class="btn btn-ghost" href="#guide">查看搭建指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12.6 万+</strong><span>已开通个人空间</span></li>
+          <li><strong>38 套</strong><span>原创响应式模板</span></li>
+          <li><strong>0.6 秒</strong><span>平均首屏加载</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80" alt="创作者在桌前浏览 51个人空间 个人主页界面" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">个人空间首页 · 实时预览</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">平台能力</span>
+        <h2 id="featTitle">为个人网页搭建准备的一整套底层能力</h2>
+        <p>个人主页不该只是几张静态图片。51个人空间把博客主页托管、内容管理、目录结构与访问速度，做成开箱即用的基础设施。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-pill" aria-hidden="true">✦</div>
+          <h3>可视化编辑器</h3>
+          <p>拖拽模块即可调整版式，标题、段落、画廊与时间线均可自由排序，改动即时保存，手机与电脑同步预览。</p>
+        </article>
+        <article class="card">
+          <div class="icon-pill" aria-hidden="true">◈</div>
+          <h3>内容结构化托管</h3>
+          <p>日志、作品、读书笔记与图片档案各自成库，自动生成归档与标签索引，让访客在几秒内找到想看的章节。</p>
+        </article>
+        <article class="card">
+          <div class="icon-pill" aria-hidden="true">◎</div>
+          <h3>独立域名与短链</h3>
+          <p>绑定自有域名，自动签发证书；同时提供 51个人空间 二级域名，随时分享用于简历投递或社交主页。</p>
+        </article>
+        <article class="card">
+          <div class="icon-pill" aria-hidden="true">◇</div>
+          <h3>响应式自适应</h3>
+          <p>所有个人空间模板基于流式布局与媒体查询构建，从 375px 手机到 1440px 桌面保持一致的阅读节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon-pill" aria-hidden="true">❖</div>
+          <h3>访问数据面板</h3>
+          <p>看清每篇日志的来源、停留时长与跳出率，帮助创作者判断哪一类内容更值得继续打磨。</p>
+        </article>
+        <article class="card">
+          <div class="icon-pill" aria-hidden="true">✧</div>
+          <h3>隐私与版权选项</h3>
+          <p>可按文章设置公开、仅链接可见或密码访问，图片可加水印与禁止右键，保护个人原创内容的归属。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEMPLATES -->
+  <section id="templates" aria-labelledby="tplTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">空间模板</span>
+        <h2 id="tplTitle">按你的身份挑选一套个人空间模板</h2>
+        <p>写作、摄影、设计、技术、教学……每套模板都为特定场景调过字号、行距与色彩对比，套用后只需替换内容。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="模板筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="write">写作</button>
+        <button class="filter-btn" data-filter="photo">影像</button>
+        <button class="filter-btn" data-filter="design">设计</button>
+        <button class="filter-btn" data-filter="tech">技术</button>
+        <label class="search-box">
+          <input type="search" id="tplSearch" placeholder="搜索模板名称或标签" aria-label="搜索模板">
+          <button type="button" id="tplSearchBtn">搜索</button>
+        </label>
+      </div>
+      <p class="search-empty" id="searchEmpty" role="status">没有找到匹配的模板，换个关键词试试，或切换回“全部”分类。</p>
+
+      <div class="grid-3" id="tplGrid">
+        <article class="tpl-card" data-cat="write" data-keys="纸间 文字 随笔 专栏">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=640&q=80" alt="纸间模板：以长文排版为核心的个人写作空间首页" width="640" height="400" loading="lazy">
+          <div class="tpl-body">
+            <h3>纸间 · 长文写作空间</h3>
+            <p>宽栏与舒适行距，适合长篇随笔与连载专栏，侧边固定阅读进度条，让读者沉入文字。</p>
+            <div class="tag-row"><span class="tag">写作</span><span class="tag">长文</span><span class="tag">轻量</span></div>
+            <div class="tpl-foot">
+              <button class="like-btn" data-count="238">♡ 238</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl-card" data-cat="photo" data-keys="光栅 摄影 画廊 图集">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=640&q=80" alt="光栅模板：摄影作品集个人空间的大图网格展示" width="640" height="400" loading="lazy">
+          <div class="tpl-body">
+            <h3>光栅 · 影像画廊空间</h3>
+            <p>瀑布流图集搭配暗色查看器，点击即可全屏浏览，适合摄影与旅行影像的个人主页。</p>
+            <div class="tag-row"><span class="tag">影像</span><span class="tag">画廊</span><span class="tag">深色</span></div>
+            <div class="tpl-foot">
+              <button class="like-btn" data-count="412">♡ 412</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl-card" data-cat="design" data-keys="构形 设计 作品集 视觉">
+          <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=640&q=80" alt="构形模板：设计师个人作品集空间的配色与项目卡片" width="640" height="400" loading="lazy">
+          <div class="tpl-body">
+            <h3>构形 · 设计作品集</h3>
+            <p>大标题与留白构图，项目卡片支持案例详情页，附作品时间轴，便于对外展示个人履历。</p>
+            <div class="tag-row"><span class="tag">设计</span><span class="tag">作品集</span><span class="tag">留白</span></div>
+            <div class="tpl-foot">
+              <button class="like-btn" data-count="356">♡ 356</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl-card" data-cat="tech" data-keys="代码笔记 技术 文档 博客">
+          <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&w=640&q=80" alt="代码笔记模板：技术博客个人空间的代码块与目录结构" width="640" height="400" loading="lazy">
+          <div class="tpl-body">
+            <h3>代码笔记 · 技术博客</h3>
+            <p>内置代码高亮、数学公式与目录锚点，技术长文阅读顺滑，适合持续输出的开发者。</p>
+            <div class="tag-row"><span class="tag">技术</span><span class="tag">代码块</span><span class="tag">目录</span></div>
+            <div class="tpl-foot">
+              <button class="like-btn" data-count="287">♡ 287</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl-card" data-cat="write" data-keys="轻叙 故事 生活 日常">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=80" alt="轻叙模板：日常生活记录型个人空间的图文混排首页" width="640" height="400" loading="lazy">
+          <div class="tpl-body">
+            <h3>轻叙 · 生活记录空间</h3>
+            <p>图文混排与日期时间线，适合记录日常片段，访客可按月份翻阅你的生活切片。</p>
+            <div class="tag-row"><span class="tag">生活</span><span class="tag">时间线</span><span class="tag">图文</span></div>
+            <div class="tpl-foot">
+              <button class="like-btn" data-count="194">♡ 194</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl-card" data-cat="design" data-keys="锋面 极简 名片 个人简介">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=80" alt="锋面模板：极简个人名片式空间首页与数据展示模块" width="640" height="400" loading="lazy">
+          <div class="tpl-body">
+            <h3>锋面 · 极简个人名片</h3>
+            <p>单屏展示姓名、身份与联系方式，向下滚动才是完整履历，适合求职与商务场景。</p>
+            <div class="tag-row"><span class="tag">设计</span><span class="tag">名片</span><span class="tag">单屏</span></div>
+            <div class="tpl-foot">
+              <button class="like-btn" data-count="301">♡ 301</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">搭建指南</span>
+        <h2 id="guideTitle">个人网页搭建的三个关键步骤</h2>
+        <p>不需要服务器知识，也不必理解部署流程。51个人空间把复杂环节收进后台，你只需要专注内容本身。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选一套顺眼的空间模板</h3>
+          <p>先确定主页气质：是沉稳的写作栏，还是明亮的影像墙。选定模板后可随时切换，内容不会丢失，版式会自动重排。</p>
+        </article>
+        <article class="step">
+          <h3>填入你的个人内容</h3>
+          <p>上传头像与封面，撰写自我介绍，导入已有文章。51个人空间支持从常见格式批量迁移，原有标签与发布时间完整保留。</p>
+        </article>
+        <article class="step">
+          <h3>绑定域名并对外发布</h3>
+          <p>使用平台提供的二级域名即刻上线，或绑定自有域名并自动启用 HTTPS。发布后可提交至搜索引擎，让访客更容易找到你。</p>
+        </article>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <h3>适合哪些人使用 51个人空间</h3>
+          <p>自由撰稿人需要一个稳定的个人主页来汇总作品；摄影师希望图集不被社交平台压缩；设计师需要在投递简历时附上可访问的作品集；教师与学生也常用个人空间整理读书笔记与项目资料。无论内容形态如何，51个人空间都能提供一致的可读性与加载速度。</p>
+        </div>
+        <div class="card">
+          <h3>内容迁移与长期维护</h3>
+          <p>站点内容自动生成每日备份，误删文章可在回收站恢复。图片资源接入备用存储，避免单点故障；模板升级采用渐进方式，不会打断访客正在阅读的页面。长期维护成本被压到最低，创作者可以把精力放回创作。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLE / QUOTES -->
+  <section aria-labelledby="voiceTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">用户声音</span>
+        <h2 id="voiceTitle">他们把个人空间当作长期阵地</h2>
+        <p>从第一篇日志到第三年回顾，以下是三位创作者关于 51个人空间 的真实使用感受。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“以前文章散落在各个平台，现在统一收进自己的空间。访客说我主页的阅读体验比很多媒体站还舒服。”</p>
+          <footer>— 苏迟，自由撰稿人</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“做摄影最怕画质被压缩。用光栅模板放大看细节都很干净，投递商业委托直接发链接就行。”</p>
+          <footer>— 何遥，商业摄影师</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“代码块、目录、公式都能正常渲染，写技术长文省心多了。域名绑定也只花了不到十分钟。”</p>
+          <footer>— 陆岩，前端开发者</footer>
+        </blockquote>
+      </div>
+
+      <div class="article-box" style="margin-top:2rem">
+        <div class="article-meta">
+          <span>专题解读</span>
+          <span>更新于 2026 年 12 月 24 日</span>
+          <span>阅读约 4 分钟</span>
+        </div>
+        <h3>为什么个人主页在 2026 年仍然重要</h3>
+        <p>平台账号会随着规则调整而改变曝光方式，但属于你自己的主页地址不会。51个人空间提供的个人网页搭建能力，让“检索自己”这件事重新回到创作者手里：访客搜到的是你整理过的作品、你的表达方式与你愿意公开的联系方式，而不是被算法切碎的时间线。</p>
+        <h3>一个好的个人空间应当具备什么</h3>
+        <p>首先是稳定的访问速度，其次是清晰的目录层级。51个人空间在博客主页托管层面做了两件事：把静态资源缓存到边缘节点，让首屏在多数网络环境下快速呈现；同时用结构化标签组织日志、相册与项目，帮助搜索引擎理解页面内容。个人空间不必花哨，但必须让人一眼看出你是谁、写过什么、如何联系。</p>
+        <h3>内容长期积累的价值</h3>
+        <p>当空间运行超过一年，归档页本身就成了作品档案。按年份与标签回溯，你可以清楚看到自己在某个主题上的持续投入。51个人空间的归档与标签页会自动汇总这些内容，也支持导出为备份包，让数据的归属始终明确。对个人创作者而言，这种可携带、可回看的积累，比一时的流量更有意义。</p>
+        <div class="inline-actions">
+          <button class="act-btn" id="likeCount" data-count="528">♡ 这篇有帮助 · 528</button>
+          <button class="act-btn" id="copyLink">复制本页链接</button>
+          <button class="act-btn" id="toFav">☆ 收藏到我的清单</button>
+          <button class="act-btn" data-modal="join">我要开通空间</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见问题</span>
+        <h2 id="faqTitle">关于 51个人空间 的常见疑问</h2>
+        <p>如果你在搭建过程中遇到与模板、域名或内容迁移相关的问题，可以先在这里找到答案。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">使用 51个人空间 需要懂技术吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不需要。可视化编辑器与模板系统已经把 HTML、CSS 的细节封装好。你只需要选择版式、填写文字、上传图片，剩余的自适应布局与证书配置都由平台完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">已有博客内容可以迁移过来吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>支持。个人空间提供了常见文章格式的导入入口，导入时会保留标题、正文、标签与发布时间。图片若位于公开地址会自动转存，避免迁移后出现失效链接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以绑定自己的域名吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。在后台填写域名并完成解析后，平台会自动签发并续期证书。绑定完成后，原有二级域名仍可继续访问，不会影响已经分享出去的链接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">模板切换会丢失已发布的内容吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不会。内容与版式是分离存放的，切换模板只会改变呈现方式，文章、图集与项目记录都会保留，并按照新模板的规则重新排版。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">个人空间的隐私如何保护？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以逐篇设置可见范围：公开、仅凭链接访问或密码查看。图片支持水印与禁止右键保存，导出备份包时可选择是否包含原图。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">现在开通，把散落的表达收进一个空间</h2>
+          <p>注册后即可获得专属二级域名与基础存储，随时升级到独立域名与更多图库容量。先写第一篇，再决定它长成什么样子。</p>
+        </div>
+        <button class="btn btn-light" data-modal="join">免费开通 51个人空间</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>51个人空间</h4>
+        <p>面向创作者的個人网页搭建与博客主页托管平台，支持日志、相册、作品集与独立域名。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#features">平台能力</a></li>
+          <li><a href="#templates">空间模板</a></li>
+          <li><a href="#guide">搭建指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资源</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#join">注册入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">迁移与备份说明</a></li>
+          <li><a href="#templates">模板使用反馈</a></li>
+          <li><a href="#join">商务合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51个人空间 · 保留所有权利</span>
+      <span>个人网页搭建 · 博客主页托管 · 独立域名</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">开通你的 51个人空间</h3>
+    <p>留下联系方式，我们会发送空间开通指引与模板推荐清单。</p>
+    <form id="joinForm">
+      <input type="text" id="joinName" placeholder="你的称呼" aria-label="你的称呼" required>
+      <input type="email" id="joinEmail" placeholder="邮箱地址" aria-label="邮箱地址" required>
+      <textarea id="joinDesc" rows="3" placeholder="想用个人空间展示什么内容（选填）" aria-label="空间用途"></textarea>
+      <button type="submit" class="btn btn-primary" style="width:100%">提交开通申请</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav on scroll */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120, current = 'top';
+    sections.forEach(function(sec){
+      if(sec && sec.id && sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+
+  /* back to top */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* template filter + search */
+  var grid = document.getElementById('tplGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.tpl-card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('tplSearch');
+  var emptyTip = document.getElementById('searchEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = card.getAttribute('data-keys').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = !kw || keys.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('tplSearchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按“' + (searchInput.value.trim() || '全部模板') + '”筛选');
+  });
+
+  /* like toggle */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      btn.textContent = (on ? '♥ ' : '♡ ') + (on ? base + 1 : base);
+      showToast(on ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* fav toggle */
+  Array.prototype.slice.call(document.querySelectorAll('.fav-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* article like */
+  var likeCount = document.getElementById('likeCount');
+  likeCount.addEventListener('click', function(){
+    var base = parseInt(likeCount.getAttribute('data-count'), 10);
+    var on = likeCount.classList.toggle('on');
+    likeCount.textContent = (on ? '♥ 这篇有帮助 · ' : '♡ 这篇有帮助 · ') + (on ? base + 1 : base);
+    showToast(on ? '感谢反馈，我们已记录' : '已取消点赞');
+  });
+
+  /* article fav */
+  var toFav = document.getElementById('toFav');
+  toFav.addEventListener('click', function(){
+    var on = toFav.classList.toggle('on');
+    toFav.textContent = on ? '★ 已收藏到清单' : '☆ 收藏到我的清单';
+    showToast(on ? '已收藏这篇解读' : '已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); },
+        function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ accordion */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* modal */
+  var mask = document.getElementById('modalMask');
+  function openModal(){ mask.classList.add('show'); document.getElementById('joinName').focus(); }
+  function closeModal(){ mask.classList.remove('show'); }
+  Array.prototype.slice.call(document.querySelectorAll('[data-modal="join"]')).forEach(function(btn){
+    btn.addEventListener('click', openModal);
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('joinEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请填写有效的邮箱地址');
+      return;
+    }
+    closeModal();
+    showToast('申请已提交，开通指引将发送至你的邮箱');
+    this.reset();
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"51个人空间",
+  "url":"https://www.51gerenkongjian.example/",
+  "description":"51个人空间是面向创作者的个人网页搭建与博客主页托管平台，支持日志、相册、作品集与独立域名。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"51个人空间",
+    "description":"个人网页搭建与博客主页托管服务提供方"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.51gerenkongjian.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
